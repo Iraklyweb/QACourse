@@ -103,7 +103,10 @@ for (const [pattern, label] of forbiddenPublishedPatterns) {
   if (pattern.test(searchText)) failures.push(`docs/assets/search-index.json: ${label}`);
 }
 const expectedLessons = 283;
-const expectedSearchRecords = 289;
+const routeMapPath = path.join(outDir, 'assets', 'route-map.json');
+const expectedSearchRecords = fs.existsSync(routeMapPath)
+  ? JSON.parse(fs.readFileSync(routeMapPath, 'utf8')).length + 8
+  : 289;
 const hasDocumentationExamples = fs.existsSync(path.join(outDir, 'examples', 'test-case.html'));
 const expectedHtmlFiles = hasSalesLanding ? (hasDocumentationExamples ? 303 : 299) : 298;
 if (expectedEnvironment === 'development' && !hasSalesLanding) failures.push('В development нет продающей страницы курса');

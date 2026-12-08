@@ -50,13 +50,8 @@ const stages = [
     ['Практика веба и API', 'practice', 'M113-114,M116-119,M152-154,M156-157,M159-160'],
     ['Дополнительные форматы и инструменты', 'advanced', 'M71-73,M75,M81,M164-166'],
   ] },
-  { id: 'database', title: '7. Базы данных и SQL', hours: 8, goal: 'Проверять данные чтением, фильтрацией и соединением таблиц.', outcome: 'Пишете SELECT, GROUP BY и JOIN для проверки результата.', topics: [
+  { id: 'database', title: '7. Базы данных и SQL', hours: 8, goal: 'Разобраться, как устроены базы данных и таблицы, и попрактиковаться в SQL.', outcome: 'Понимаете, как хранятся данные, и умеете получать их с помощью SQL.', resource: { title: 'Тренажёр SQL — SQL Academy', url: 'https://sql-academy.org/ru/guide' }, topics: [
     ['База данных и таблицы', 'core', 'M132-135'],
-    ['SELECT, группировка и агрегация', 'core', 'M136-140'],
-    ['JOIN и вложенные запросы', 'core', 'M143-144'],
-    ['Практика SQL', 'practice', 'M141-142,M145,M151'],
-    ['Изменение данных', 'advanced', 'M146-147'],
-    ['Шпаргалка и рабочие инструменты', 'reference', 'M148,M150,M162-163'],
   ] },
   { id: 'end-to-end', title: '8. Сквозная практика', hours: 10, goal: 'Пройти путь от требования через проверку до дефекта.', outcome: 'Собираете цельный пример работы тестировщика и план дальнейшей практики.', topics: [
     ['Разбор готовых сценариев', 'reference', 'M53-54'],
@@ -130,7 +125,10 @@ export function buildCurriculum(courses) {
     const taskTypes = new Set(items.map((item) => item.taskType === 'lecture' ? 'lecture' : 'practice'));
     return { title, role, kind: taskTypes.size === 2 ? 'mixed' : [...taskTypes][0], items };
   }) }));
-  const archivedOnly = new Set(['mqa-base:42', 'mqa-base:72']);
+  const archivedOnly = new Set([
+    'mqa-base:42', 'mqa-base:72',
+    ...expand('M136-148,M150-151,M162-163').map(({ courseSlug, number }) => `${courseSlug}:${number}`),
+  ]);
   const missing = [...lookup.keys()].filter((key) => !seen.has(key) && !archivedOnly.has(key));
   if (missing.length) throw new Error(`Не распределены ${missing.length} шагов: ${missing.join(', ')}`);
   for (const record of records) {

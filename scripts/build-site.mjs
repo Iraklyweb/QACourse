@@ -570,7 +570,7 @@ const courses = courseDefs.map((def) => {
   };
 });
 
-fs.rmSync(outDir, { recursive: true, force: true });
+if (!process.argv.includes('--incremental')) fs.rmSync(outDir, { recursive: true, force: true });
 fs.mkdirSync(outDir, { recursive: true });
 
 const totalSourcePages = courses.reduce((sum, course) => sum + course.pages.length, 0);
@@ -655,6 +655,7 @@ function routeHome() {
     <header><span>${String(stage.number).padStart(2, '0')}</span><div><p>Этап ${stage.number}</p><h2>${escapeHtml(displayStageTitle(stage.title))}</h2></div><strong>${stage.hours} ч · ${stepCount(stage.topics.reduce((sum, topic) => sum + topic.items.length, 0))}</strong></header>
     <p class="stage-goal">${escapeHtml(stage.goal)} <strong>Результат:</strong> ${escapeHtml(stage.outcome)}</p>${stage.id === 'end-to-end' ? '<aside class="capstone"><h3>Итоговая работа</h3><p>Возьмите один знакомый веб-сценарий. Зафиксируйте требование и вопросы к нему, составьте проверки, выполните их в интерфейсе и при необходимости через API/БД, затем опишите один воспроизводимый дефект. Упражнения ниже взяты из разных исходных контекстов: используйте их как образцы отдельных действий, а итоговую цепочку соберите на одном выбранном сценарии.</p></aside>' : ''}
     <div class="chapter-list">${stage.topics.map((topic, topicIndex) => `<details id="${stage.id}-topic-${topicIndex + 1}"><summary><span>${escapeHtml(topic.title)} <small class="role-chip ${topic.kind}">${kindLabel[topic.kind]}</small></span><span class="chapter-toggle"><small>${topic.items.length}</small><span class="chapter-chevron" aria-hidden="true">▸</span></span></summary><ol>${topic.items.map((item) => `<li><a href="${item.url}"><span>${String(item.route.lessonOrder).padStart(3, '0')}</span><strong>${escapeHtml(item.title)}</strong><em>${item.alternativeTo ? 'Другой разбор' : escapeHtml(item.source.course === 'mqa-base' ? 'MQA Base' : 'Ручное тестирование')}</em></a></li>`).join('')}</ol></details>`).join('')}</div>
+${stage.resource ? `    <aside class="capstone"><h3>${escapeHtml(stage.resource.title)}</h3><p>После лекций перейдите к интерактивным урокам и задачам по SQL.</p><a href="${escapeHtml(stage.resource.url)}">Открыть SQL Academy →</a></aside>` : ''}
   </section>`).join('');
   return `<section class="intro-course-card"><div><h1>${escapeHtml(introCourse.title)}</h1><p>${escapeHtml(introCourse.description)}</p></div><div class="intro-course-actions"><strong>${introCourse.totalMinutes / 60} часа</strong><a class="route-start" href="courses/${introCourse.slug}/">Открыть вводный курс →</a></div></section>
   <section class="home-intro route-intro" id="main-route"><div><span class="eyebrow">Основной курс QA · ${mainCourseHours} часов · ${stepCount(totalPages)}</span><h1>От знакомства с QA<br><span>до найденного дефекта</span></h1></div><div class="home-copy"><a class="route-start" href="${curriculum.records[0].url}">Перейти к основному курсу →</a><form class="search-hero" action="search.html" role="search"><label class="sr-only" for="home-search">Поиск по маршруту</label><input id="home-search" name="q" type="search" placeholder="Например, граничные значения" required><button>Найти</button></form></div></section>
@@ -754,6 +755,9 @@ for (const course of courses) {
     const routeRecord = routePosition?.record;
     const routePrevious = routePosition ? curriculum.records[routePosition.index - 1] : null;
     const routeNext = routePosition ? curriculum.records[routePosition.index + 1] : null;
+    const nextResource = routeRecord && routeNext?.route.stage !== routeRecord.route.stage
+      ? curriculum.stages.find((stage) => stage.id === routeRecord.route.stage)?.resource
+      : undefined;
     const alternativeBase = routeRecord?.alternativeTo ? routeBySourceKey.get(routeRecord.alternativeTo) : null;
     const documentationExample = documentationExampleByLesson.get(currentUrl);
     const usesUnifiedPracticeNumber = followsRoute && ['Основная практика документов', 'Дополнительные задания — по желанию'].includes(routeRecord.route.topic);
@@ -770,6 +774,7 @@ for (const course of courses) {
         <article class="lesson"><nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="../../index.html">${followsRoute ? 'Единый маршрут' : 'Главная'}</a><span>/</span>${followsRoute ? `<a href="../../index.html#${routeRecord.route.stage}">${escapeHtml(routeRecord.route.stageTitle)}</a><span>/</span><span>${escapeHtml(routeRecord.route.topic)}</span>` : `<a href="index.html">${escapeHtml(course.title)}</a><span>/</span><span>${escapeHtml(page.moduleName)}</span><span>/</span><span>${escapeHtml(page.chapterName)}</span>`}</nav>
           <header class="lesson-head"><span class="type-chip">${pageKind(page.taskType)}</span><h1>${escapeHtml(followsRoute ? routeRecord.title : page.safeTitle)}</h1><p>${escapeHtml(page.moduleName)} · ${escapeHtml(page.chapterName)}</p>${alternativeBase ? `<p class="alternative-note">Другой разбор темы. <a href="../../${alternativeBase.url}">Основное объяснение: ${escapeHtml(alternativeBase.title)} →</a></p>` : ''}</header>${documentationExample ? `\n          ${lessonExampleCallout(documentationExample)}` : ''}
           <div class="lesson-content ${course.slug === 'mqa-base' && page.number === 84 ? 'numbered-attributes' : ''}">${lessonHtml || '<p>Текст для этого шага отсутствует в выгрузке.</p>'}</div>
+${nextResource ? `          <p class="lesson-info"><a href="${escapeHtml(nextResource.url)}">${escapeHtml(nextResource.title)} →</a></p>` : ''}
           ${followsRoute ? routePager : `<nav class="pager" aria-label="Навигация между шагами">${previous ? `<a class="prev" href="${previous.file}"><small>Назад</small><span>← ${escapeHtml(previous.safeTitle)}</span></a>` : '<span></span>'}${next ? `<a class="next" href="${next.file}"><small>Дальше</small><span>${escapeHtml(next.safeTitle)} →</span></a>` : `<a class="next" href="index.html"><small>Готово</small><span>К структуре курса →</span></a>`}</nav>`}
           <p class="source-note">Источник: <a href="index.html">${escapeHtml(course.title)}</a> · ${escapeHtml(page.moduleName)} / ${escapeHtml(page.chapterName)} · исходный шаг ${page.number}.</p>
         </article></div>`,

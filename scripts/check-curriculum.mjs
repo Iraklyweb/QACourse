@@ -14,7 +14,7 @@ const expected = new Set([
   ...Array.from({ length: 127 }, (_, i) => `courses/mqa-base/step-${String(i + 1).padStart(3, '0')}.html`),
 ]);
 for (const [course, steps] of [
-  ['manual-testing', [57, 58, 120, 121, 131, 167, 168]],
+  ['manual-testing', [57, 58, 120, 121, 131, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 150, 151, 162, 163, 167, 168]],
   ['mqa-base', [79, 99, 100, 126, 127]],
 ]) for (const step of steps) expected.delete(`courses/${course}/step-${String(step).padStart(3, '0')}.html`);
 expected.delete('courses/mqa-base/step-042.html');
@@ -61,7 +61,7 @@ if (firstPracticeIndex <= lastExampleIndex) fail('Практика докуме�
 if (!home.includes('id="interview"') || !home.includes('Лекции</small>') || !home.includes('Практика</small>')) fail('Нет блока собеседования или новых типов тем');
 if (!home.includes('id="end-to-end-topic-2"') || !home.includes('Выбрать и уточнить требование <small class="role-chip mixed">Лекции + практика</small>')) fail('Тема с лекцией и заданием должна быть смешанной');
 if (/\b(?:21|54) шагов\b/.test(home) || /<h2>\d+\.\s/.test(home)) fail('Ошибочное склонение или двойная нумерация этапов');
-if (!home.includes('Основной курс QA · 78 часов · 281 шаг') || !home.includes('<strong>9 ч · 23 шага</strong>') || !home.includes('<strong>15 ч · 61 шаг</strong>') || !home.includes('<strong>8 ч · 21 шаг</strong>')) fail('Неверное время или склонение количества шагов');
+if (!home.includes('Основной курс QA · 78 часов · 264 шага') || !home.includes('<strong>9 ч · 23 шага</strong>') || !home.includes('<strong>15 ч · 61 шаг</strong>') || !home.includes('<strong>8 ч · 4 шага</strong>')) fail('Неверное время или склонение количества шагов');
 if (!qaSearch.every((record) => record.stageId && record.topicId && record.stageNumber)) fail('Поиску не хватает ссылок на этапы и темы');
 for (const [step, minimumBlocks] of [[84, 9], [86, 12], [87, 13]]) {
   const lesson = fs.readFileSync(path.join(outDir, `courses/mqa-base/step-${String(step).padStart(3, '0')}.html`), 'utf8');

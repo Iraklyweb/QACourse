@@ -4811,346 +4811,6 @@
   {
     "source": {
       "course": "manual-testing",
-      "step": 136,
-      "module": "SQL",
-      "chapter": "Запросы типа SELECT"
-    },
-    "route": {
-      "stage": "database",
-      "stageTitle": "7. Базы данных и SQL",
-      "topic": "SELECT, группировка и агрегация",
-      "stageOrder": 7,
-      "topicOrder": 2,
-      "lessonOrder": 241,
-      "role": "core"
-    },
-    "title": "Лекция «Запросы SELECT в SQL/MySQL»",
-    "taskType": "lecture",
-    "url": "courses/manual-testing/step-136.html"
-  },
-  {
-    "source": {
-      "course": "manual-testing",
-      "step": 137,
-      "module": "SQL",
-      "chapter": "Запросы типа SELECT"
-    },
-    "route": {
-      "stage": "database",
-      "stageTitle": "7. Базы данных и SQL",
-      "topic": "SELECT, группировка и агрегация",
-      "stageOrder": 7,
-      "topicOrder": 2,
-      "lessonOrder": 242,
-      "role": "core"
-    },
-    "title": "Лекция «Другие запросы в SQL»",
-    "taskType": "lecture",
-    "url": "courses/manual-testing/step-137.html"
-  },
-  {
-    "source": {
-      "course": "manual-testing",
-      "step": 138,
-      "module": "SQL",
-      "chapter": "Запросы типа SELECT"
-    },
-    "route": {
-      "stage": "database",
-      "stageTitle": "7. Базы данных и SQL",
-      "topic": "SELECT, группировка и агрегация",
-      "stageOrder": 7,
-      "topicOrder": 2,
-      "lessonOrder": 243,
-      "role": "core"
-    },
-    "title": "Лекция «Группировка»",
-    "taskType": "lecture",
-    "url": "courses/manual-testing/step-138.html"
-  },
-  {
-    "source": {
-      "course": "manual-testing",
-      "step": 139,
-      "module": "SQL",
-      "chapter": "Запросы типа SELECT"
-    },
-    "route": {
-      "stage": "database",
-      "stageTitle": "7. Базы данных и SQL",
-      "topic": "SELECT, группировка и агрегация",
-      "stageOrder": 7,
-      "topicOrder": 2,
-      "lessonOrder": 244,
-      "role": "core"
-    },
-    "title": "Лекция «Агрегатные функции»",
-    "taskType": "lecture",
-    "url": "courses/manual-testing/step-139.html"
-  },
-  {
-    "source": {
-      "course": "manual-testing",
-      "step": 140,
-      "module": "SQL",
-      "chapter": "Запросы типа SELECT"
-    },
-    "route": {
-      "stage": "database",
-      "stageTitle": "7. Базы данных и SQL",
-      "topic": "SELECT, группировка и агрегация",
-      "stageOrder": 7,
-      "topicOrder": 2,
-      "lessonOrder": 245,
-      "role": "core"
-    },
-    "title": "Лекция «Группировка и фильтрация оператором HAVING»",
-    "taskType": "lecture",
-    "url": "courses/manual-testing/step-140.html"
-  },
-  {
-    "source": {
-      "course": "manual-testing",
-      "step": 143,
-      "module": "SQL",
-      "chapter": "Запросы JOIN"
-    },
-    "route": {
-      "stage": "database",
-      "stageTitle": "7. Базы данных и SQL",
-      "topic": "JOIN и вложенные запросы",
-      "stageOrder": 7,
-      "topicOrder": 3,
-      "lessonOrder": 246,
-      "role": "core"
-    },
-    "title": "Лекция «Вложенные запросы»",
-    "taskType": "lecture",
-    "url": "courses/manual-testing/step-143.html"
-  },
-  {
-    "source": {
-      "course": "manual-testing",
-      "step": 144,
-      "module": "SQL",
-      "chapter": "Запросы JOIN"
-    },
-    "route": {
-      "stage": "database",
-      "stageTitle": "7. Базы данных и SQL",
-      "topic": "JOIN и вложенные запросы",
-      "stageOrder": 7,
-      "topicOrder": 3,
-      "lessonOrder": 247,
-      "role": "core"
-    },
-    "title": "Лекция «Запросы JOIN в SQL/MySQL»",
-    "taskType": "lecture",
-    "url": "courses/manual-testing/step-144.html"
-  },
-  {
-    "source": {
-      "course": "manual-testing",
-      "step": 141,
-      "module": "SQL",
-      "chapter": "Запросы типа SELECT"
-    },
-    "route": {
-      "stage": "database",
-      "stageTitle": "7. Базы данных и SQL",
-      "topic": "Практика SQL",
-      "stageOrder": 7,
-      "topicOrder": 4,
-      "lessonOrder": 248,
-      "role": "practice"
-    },
-    "title": "SQL. Практическое задание №1. Проверяемое задание «SELECT»",
-    "taskType": "mentorCheckTask",
-    "url": "courses/manual-testing/step-141.html"
-  },
-  {
-    "source": {
-      "course": "manual-testing",
-      "step": 142,
-      "module": "SQL",
-      "chapter": "Запросы типа SELECT"
-    },
-    "route": {
-      "stage": "database",
-      "stageTitle": "7. Базы данных и SQL",
-      "topic": "Практика SQL",
-      "stageOrder": 7,
-      "topicOrder": 4,
-      "lessonOrder": 249,
-      "role": "practice"
-    },
-    "title": "SQL. Практическое задание №2. Проверяемое задание «GROUPBY»",
-    "taskType": "mentorCheckTask",
-    "url": "courses/manual-testing/step-142.html"
-  },
-  {
-    "source": {
-      "course": "manual-testing",
-      "step": 145,
-      "module": "SQL",
-      "chapter": "Запросы JOIN"
-    },
-    "route": {
-      "stage": "database",
-      "stageTitle": "7. Базы данных и SQL",
-      "topic": "Практика SQL",
-      "stageOrder": 7,
-      "topicOrder": 4,
-      "lessonOrder": 250,
-      "role": "practice"
-    },
-    "title": "SQL. Практическое задание №3. Проверяемое задание «JOIN»",
-    "taskType": "mentorCheckTask",
-    "url": "courses/manual-testing/step-145.html"
-  },
-  {
-    "source": {
-      "course": "manual-testing",
-      "step": 151,
-      "module": "SQL",
-      "chapter": "Практика"
-    },
-    "route": {
-      "stage": "database",
-      "stageTitle": "7. Базы данных и SQL",
-      "topic": "Практика SQL",
-      "stageOrder": 7,
-      "topicOrder": 4,
-      "lessonOrder": 251,
-      "role": "practice"
-    },
-    "title": "Лекция «Как сдавать SQL Academy»",
-    "taskType": "lecture",
-    "url": "courses/manual-testing/step-151.html"
-  },
-  {
-    "source": {
-      "course": "manual-testing",
-      "step": 146,
-      "module": "SQL",
-      "chapter": "Insert, Update, Delete"
-    },
-    "route": {
-      "stage": "database",
-      "stageTitle": "7. Базы данных и SQL",
-      "topic": "Изменение данных",
-      "stageOrder": 7,
-      "topicOrder": 5,
-      "lessonOrder": 252,
-      "role": "advanced"
-    },
-    "title": "Лекция «Операторы INSERT, UPDATE, DELETE»",
-    "taskType": "lecture",
-    "url": "courses/manual-testing/step-146.html"
-  },
-  {
-    "source": {
-      "course": "manual-testing",
-      "step": 147,
-      "module": "SQL",
-      "chapter": "Insert, Update, Delete"
-    },
-    "route": {
-      "stage": "database",
-      "stageTitle": "7. Базы данных и SQL",
-      "topic": "Изменение данных",
-      "stageOrder": 7,
-      "topicOrder": 5,
-      "lessonOrder": 253,
-      "role": "advanced"
-    },
-    "title": "SQL. Практическое задание №4. Проверяемое задание «INSERT, UPDATE, DELETE»",
-    "taskType": "mentorCheckTask",
-    "url": "courses/manual-testing/step-147.html"
-  },
-  {
-    "source": {
-      "course": "manual-testing",
-      "step": 148,
-      "module": "SQL",
-      "chapter": "Insert, Update, Delete"
-    },
-    "route": {
-      "stage": "database",
-      "stageTitle": "7. Базы данных и SQL",
-      "topic": "Шпаргалка и рабочие инструменты",
-      "stageOrder": 7,
-      "topicOrder": 6,
-      "lessonOrder": 254,
-      "role": "reference"
-    },
-    "title": "Лекция «Шпаргалка по основным операторам SQL»",
-    "taskType": "lecture",
-    "url": "courses/manual-testing/step-148.html"
-  },
-  {
-    "source": {
-      "course": "manual-testing",
-      "step": 150,
-      "module": "SQL",
-      "chapter": "Собеседование и реальность"
-    },
-    "route": {
-      "stage": "database",
-      "stageTitle": "7. Базы данных и SQL",
-      "topic": "Шпаргалка и рабочие инструменты",
-      "stageOrder": 7,
-      "topicOrder": 6,
-      "lessonOrder": 255,
-      "role": "reference"
-    },
-    "title": "Лекция «SQL и работа»",
-    "taskType": "lecture",
-    "url": "courses/manual-testing/step-150.html"
-  },
-  {
-    "source": {
-      "course": "manual-testing",
-      "step": 162,
-      "module": "SQL",
-      "chapter": "Практика"
-    },
-    "route": {
-      "stage": "database",
-      "stageTitle": "7. Базы данных и SQL",
-      "topic": "Шпаргалка и рабочие инструменты",
-      "stageOrder": 7,
-      "topicOrder": 6,
-      "lessonOrder": 256,
-      "role": "reference"
-    },
-    "title": "Лекция «Инструмент DBeaver»",
-    "taskType": "lecture",
-    "url": "courses/manual-testing/step-162.html"
-  },
-  {
-    "source": {
-      "course": "manual-testing",
-      "step": 163,
-      "module": "SQL",
-      "chapter": "Практика"
-    },
-    "route": {
-      "stage": "database",
-      "stageTitle": "7. Базы данных и SQL",
-      "topic": "Шпаргалка и рабочие инструменты",
-      "stageOrder": 7,
-      "topicOrder": 6,
-      "lessonOrder": 257,
-      "role": "reference"
-    },
-    "title": "Лекция «Пример справочного значения»",
-    "taskType": "lecture",
-    "url": "courses/manual-testing/step-163.html"
-  },
-  {
-    "source": {
-      "course": "manual-testing",
       "step": 53,
       "module": "Виды тестирования",
       "chapter": "Работа и собеседования"
@@ -5161,7 +4821,7 @@
       "topic": "Разбор готовых сценариев",
       "stageOrder": 8,
       "topicOrder": 1,
-      "lessonOrder": 258,
+      "lessonOrder": 241,
       "role": "reference"
     },
     "title": "Лекция «Как виды тестирования выглядят на практике»",
@@ -5181,7 +4841,7 @@
       "topic": "Разбор готовых сценариев",
       "stageOrder": 8,
       "topicOrder": 1,
-      "lessonOrder": 259,
+      "lessonOrder": 242,
       "role": "reference"
     },
     "title": "Лекция «Все виды тестирования на проекте»",
@@ -5201,7 +4861,7 @@
       "topic": "Выбрать и уточнить требование",
       "stageOrder": 8,
       "topicOrder": 2,
-      "lessonOrder": 260,
+      "lessonOrder": 243,
       "role": "practice"
     },
     "title": "Лекция «Как определить, что нужно тестировать?»",
@@ -5221,7 +4881,7 @@
       "topic": "Выбрать и уточнить требование",
       "stageOrder": 8,
       "topicOrder": 2,
-      "lessonOrder": 261,
+      "lessonOrder": 244,
       "role": "practice"
     },
     "title": "Требования. Практическое задание №1",
@@ -5241,7 +4901,7 @@
       "topic": "Спроектировать и записать проверки",
       "stageOrder": 8,
       "topicOrder": 3,
-      "lessonOrder": 262,
+      "lessonOrder": 245,
       "role": "practice"
     },
     "title": "ТК. Практическое задание №5",
@@ -5261,7 +4921,7 @@
       "topic": "Спроектировать и записать проверки",
       "stageOrder": 8,
       "topicOrder": 3,
-      "lessonOrder": 263,
+      "lessonOrder": 246,
       "role": "practice"
     },
     "title": "ТК. Практическое задание №6 ",
@@ -5281,7 +4941,7 @@
       "topic": "Проверить веб, API и данные",
       "stageOrder": 8,
       "topicOrder": 4,
-      "lessonOrder": 264,
+      "lessonOrder": 247,
       "role": "practice"
     },
     "title": "API. Практическое задание №3",
@@ -5301,7 +4961,7 @@
       "topic": "Проверить веб, API и данные",
       "stageOrder": 8,
       "topicOrder": 4,
-      "lessonOrder": 265,
+      "lessonOrder": 248,
       "role": "practice"
     },
     "title": "SQL. Практическое задание №7",
@@ -5321,7 +4981,7 @@
       "topic": "Описать найденный дефект",
       "stageOrder": 8,
       "topicOrder": 5,
-      "lessonOrder": 266,
+      "lessonOrder": 249,
       "role": "practice"
     },
     "title": "БР. Практическое задание №2",
@@ -5341,7 +5001,7 @@
       "topic": "Описать найденный дефект",
       "stageOrder": 8,
       "topicOrder": 5,
-      "lessonOrder": 267,
+      "lessonOrder": 250,
       "role": "practice"
     },
     "title": "БР. Практическое задание №4",
@@ -5361,7 +5021,7 @@
       "topic": "Как проходит собеседование",
       "stageOrder": 9,
       "topicOrder": 1,
-      "lessonOrder": 268,
+      "lessonOrder": 251,
       "role": "reference"
     },
     "title": "Лекция «Собеседования»",
@@ -5381,7 +5041,7 @@
       "topic": "Требования и тест-дизайн",
       "stageOrder": 9,
       "topicOrder": 2,
-      "lessonOrder": 269,
+      "lessonOrder": 252,
       "role": "reference"
     },
     "title": "Лекция «Требования на собеседовании»",
@@ -5401,7 +5061,7 @@
       "topic": "Требования и тест-дизайн",
       "stageOrder": 9,
       "topicOrder": 2,
-      "lessonOrder": 270,
+      "lessonOrder": 253,
       "role": "reference"
     },
     "title": "Лекция «Техники тест-дизайна на собеседовании и в работе»",
@@ -5421,7 +5081,7 @@
       "topic": "Виды тестирования",
       "stageOrder": 9,
       "topicOrder": 3,
-      "lessonOrder": 271,
+      "lessonOrder": 254,
       "role": "reference"
     },
     "title": "Лекция «Виды тестирования: как отвечать на собеседовании»",
@@ -5441,7 +5101,7 @@
       "topic": "Виды тестирования",
       "stageOrder": 9,
       "topicOrder": 3,
-      "lessonOrder": 272,
+      "lessonOrder": 255,
       "role": "reference"
     },
     "title": "Лекция «Какие виды тестирования применяли на практике»",
@@ -5461,7 +5121,7 @@
       "topic": "Виды тестирования",
       "stageOrder": 9,
       "topicOrder": 3,
-      "lessonOrder": 273,
+      "lessonOrder": 256,
       "role": "reference"
     },
     "title": "Лекция «Какие виды тестирования применяли на практике. Часть 2»",
@@ -5481,7 +5141,7 @@
       "topic": "Виды тестирования",
       "stageOrder": 9,
       "topicOrder": 3,
-      "lessonOrder": 274,
+      "lessonOrder": 257,
       "role": "reference"
     },
     "title": "Лекция «Типовые уточняющие вопросы от интервьюера»",
@@ -5501,7 +5161,7 @@
       "topic": "Клиент-серверная архитектура",
       "stageOrder": 9,
       "topicOrder": 4,
-      "lessonOrder": 275,
+      "lessonOrder": 258,
       "role": "reference"
     },
     "title": "Лекция «Клиент-серверная архитектура: как отвечать на собеседовании»",
@@ -5521,7 +5181,7 @@
       "topic": "Веб, API и HTTP",
       "stageOrder": 9,
       "topicOrder": 5,
-      "lessonOrder": 276,
+      "lessonOrder": 259,
       "role": "reference"
     },
     "title": "Лекция «HTTP и HTTPS: основы для собеседования и работы»",
@@ -5541,7 +5201,7 @@
       "topic": "Веб, API и HTTP",
       "stageOrder": 9,
       "topicOrder": 5,
-      "lessonOrder": 277,
+      "lessonOrder": 260,
       "role": "reference"
     },
     "title": "Лекция «Вопросы про REST и SOAP на собеседовании»",
@@ -5561,7 +5221,7 @@
       "topic": "Веб, API и HTTP",
       "stageOrder": 9,
       "topicOrder": 5,
-      "lessonOrder": 278,
+      "lessonOrder": 261,
       "role": "reference"
     },
     "title": "Лекция «HTTP-статус-коды на собеседовании: что важно знать»",
@@ -5581,7 +5241,7 @@
       "topic": "Веб, API и HTTP",
       "stageOrder": 9,
       "topicOrder": 5,
-      "lessonOrder": 279,
+      "lessonOrder": 262,
       "role": "reference"
     },
     "title": "Лекция «HTTP-методы: часто задаваемые вопросы на собеседовании»",
@@ -5601,7 +5261,7 @@
       "topic": "Веб, API и HTTP",
       "stageOrder": 9,
       "topicOrder": 5,
-      "lessonOrder": 280,
+      "lessonOrder": 263,
       "role": "reference"
     },
     "title": "Лекция «Кэш и куки: что спрашивают на собеседованиях и как используются в работе»",
@@ -5621,7 +5281,7 @@
       "topic": "SQL",
       "stageOrder": 9,
       "topicOrder": 6,
-      "lessonOrder": 281,
+      "lessonOrder": 264,
       "role": "reference"
     },
     "title": "Лекция «SQL и собеседования»",
