@@ -205,7 +205,7 @@ function shell({ title, description, depth = 0, body, current = '' }) {
     </form>
   </header>
   <main id="main">${body}</main>
-  <footer><span>Курс QA · без отслеживания и отправки ответов</span><a href="${base}about.html">О сайте</a></footer>
+  <footer><span>Курс QA</span><a href="${base}about.html">О сайте</a></footer>
 </body>
 </html>`;
 }
